@@ -1,7 +1,10 @@
-_**Snake and Ladder Problem**_
-**Problem Statement:** Given a snake and ladder board, find the minimum number of dice
+# _**Snake and Ladder Problem**_
+
+**Problem Statement:** 
+Given a snake and ladder board, find the minimum number of dice
 throws required for a player to reach the destination or last cell from source or 1st cell and
 display the winner.
+
 **Description:**
 Consider the following snake and ladder board.
 In your game there are two players, let playerA and playerB, both should start from the base that
@@ -25,11 +28,13 @@ without a dice throw, according to which their position should also be updated.
 - The loop should run until any of the player not reached to destination cell.
 - After the loop terminates your program should display total number of dice thrown by
 each player and the winner's name.
+
 **Points distribution:**
 • [2 points] Write condition for loop
 • [7 points] Write game logic
 • [1 point] Write condition for a tie game
 [Moreover you need to update the SnakeAndLadder.java file provided to you only.]
+
 **Sample Output:**
 Input 2 player names
 Sachin
